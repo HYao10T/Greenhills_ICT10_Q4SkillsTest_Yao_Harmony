@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+        <link rel="stylesheet" href="style.css" />
+    <title>Skills Test: Attendance Tracker</title>
+</head>
+<body>
+    <!-- FORM -->
+    <py-config>
+    packages = ["numpy", "matplotlib"] 
+    </py-config>
+
+    <form>
+        <!-- ATTENDANCE TRACKER -->
+        <div id="attendance">
+            <h2>Attendance Tracker</h2>
+            <br>
+            <label for="day">Select day:</label>
+             <select id="day" name="day">
+                <br><br>
+                <option value="">select</option>
+                <option value="0">Monday</option>
+                <option value="1">Tuesday</option>
+                <option value="2">Wednesday</option>
+                <option value="3">Thursday</option>
+                <option value="4">Friday</option>
+            </select>
+                <br><br>
+                <label for="absent">Number of Absences:</label><br>
+                <input type="number" id="absent" name="absent" placeholder="enter absences">
+
+                <br><br>
+                <input type="button" py-click="attendancechecker" value="Show">
+        </div>
+    </form>
+    <!-- DIV CLASSES -->
+    <div id="output1"></div>    
+
+    <!-- PYSCRIPT -->
+    <py-script src="main.py"></py-script>
+</body> 
+</html>
