@@ -13,6 +13,7 @@ absences = np.array([0, 0, 0, 0, 0])
 days = np.array(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"])
 
 def attendancechecker(e):
+    plt.clf()
     document.getElementById("output1").innerHTML = ""  # clear the output
 
     days_value = int(document.getElementById("day").value)
